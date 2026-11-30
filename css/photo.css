@@ -220,6 +220,15 @@ body.film-open .nav-links {
   .nav-title { font-size: 18px; }
   .nav-sub { font-size: 11px; }
 
+  /* Bigger tap targets */
+  .nav-links { text-align: right; margin-right: -10px; }
+
+  .nav-links a {
+    display: inline-block;
+    padding: 12px 10px;
+    margin-left: 6px;
+  }
+
   .photo {
     padding: 110px 14px 40px;
     --gutter: 8px;

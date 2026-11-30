@@ -370,6 +370,15 @@ body.ready .slide.active .slide-title {
 
   .nav-sub { font-size: 11px; }
 
+  /* Bigger tap targets */
+  .nav-links { text-align: right; margin-right: -10px; }
+
+  .nav-links a {
+    display: inline-block;
+    padding: 12px 10px;
+    margin-left: 6px;
+  }
+
   .slide-title {
     left: 20px;
     bottom: 22px;

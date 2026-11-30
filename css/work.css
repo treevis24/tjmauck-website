@@ -282,6 +282,15 @@ body.film-open .nav-links {
   .nav-title { font-size: 18px; }
   .nav-sub { font-size: 11px; }
 
+  /* Bigger tap targets */
+  .nav-links { text-align: right; margin-right: -10px; }
+
+  .nav-links a {
+    display: inline-block;
+    padding: 12px 10px;
+    margin-left: 6px;
+  }
+
   .work {
     grid-template-columns: 1fr;
     padding: 110px 20px 40px;
